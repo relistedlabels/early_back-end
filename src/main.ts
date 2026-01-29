@@ -23,6 +23,9 @@ app.enableCors({
       'http://localhost:5000',
       'http://127.0.0.1:5000',
       'https://www.relistedlabels.com',
+      "https://early-access.relistedlabels.com"
+      "https://early-back-end-s5f1.onrender.com"
+
     ];
 
     if (
